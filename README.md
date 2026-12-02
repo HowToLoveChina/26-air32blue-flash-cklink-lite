@@ -43,7 +43,7 @@ The pre-converted firmware is v2.36, if it is outdated, you can find latest 'ckl
 ```
 
 
-=== air32 小蓝板  ===
+## air32 小蓝板  
 - 刷入
 ```
 openocd   -f interface/stlink.cfg   -c "transport select hla_swd"   -f air32f103.cfg   -c "adapter speed 1000"   -c "init"   -c "reset halt"
