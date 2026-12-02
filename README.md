@@ -34,8 +34,27 @@ After programmed, the pinmap is:
 
 The pre-converted firmware is v2.36, if it is outdated, you can find latest 'cklink-lite.hex' firmware and convert it yourself as:
 
+
+
+
+
 ```
 ./cklink-lite-fw-convertor <hex file>
 ```
+
+
+=== air32 小蓝板  ===
+- 刷入
+```
+openocd   -f interface/stlink.cfg   -c "transport select hla_swd"   -f air32f103.cfg   -c "adapter speed 1000"   -c "init"   -c "reset halt"
+```
+
+- 连接
+```
+pa0-> reset
+pa5-> dat(pa4)
+pa1-> clk(pa1)
+``` 
+
 
 
