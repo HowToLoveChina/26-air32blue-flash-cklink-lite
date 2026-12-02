@@ -1,4 +1,4 @@
-# cklink-lite-fw-convertor
+# cklink-lite-fw-convertor  适用air32f103cbt6小蓝板 
 
 'cklink_lite.hex' shipped with C-Sky debug server can be programmed to STM32F103 bluepill to make your own CK-Link lite debugger. CK-Link debugger can be used with C-Sky series MCU and RISC-V series MCU / CPU from T-Head. 
 
